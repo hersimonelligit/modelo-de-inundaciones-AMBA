@@ -1,0 +1,12 @@
+numpy
+scipy
+matplotlib
+geopandas
+pyproj
+shapely
+rasterio
+requests
+pytest
+pandas
+pystac-client
+planetary-computer
